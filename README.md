@@ -3,8 +3,7 @@
 # AWS QR Code Application CI-CD Pipeline
 Python QR Code Generator application, Flask API + dark themed frontend, Dockerised and deployed to EC2 via AWS CodeDeploy.
 
-<img width="1280" height="720" alt="AWS_CICD_Series (10)" src="https://github.com/user-attachments/assets/ed7b875b-94ac-4be9-9585-fcab1d73231b" />
-
+<img width="1280" height="720" alt="AWS_CICD_Series (10)" src="https://github.com/user-attachments/assets/0ede60d7-2b83-4d7c-9c40-dc2d26a6e17b" />
 
 ![App Pipeline](https://img.shields.io/badge/pipeline-app-blue?style=flat-square&logo=amazonaws)
 ![Python](https://img.shields.io/badge/python-3.12-yellow?style=flat-square&logo=python)
