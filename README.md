@@ -1,4 +1,10 @@
-# aws-cicd-qrcode-python-app
+<div align="center">
+
+# AWS QR Code Application CI-CD Pipeline
+Python QR Code Generator application, Flask API + dark themed frontend, Dockerised and deployed to EC2 via AWS CodeDeploy.
+
+<img width="1280" height="720" alt="AWS_CICD_Series (10)" src="https://github.com/user-attachments/assets/ed7b875b-94ac-4be9-9585-fcab1d73231b" />
+
 
 ![App Pipeline](https://img.shields.io/badge/pipeline-app-blue?style=flat-square&logo=amazonaws)
 ![Python](https://img.shields.io/badge/python-3.12-yellow?style=flat-square&logo=python)
@@ -7,7 +13,23 @@
 ![Deploy](https://img.shields.io/badge/deploy-CodeDeploy-orange?style=flat-square&logo=amazonaws)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 
-Python QR Code Generator application — Flask API + dark themed frontend, Dockerised and deployed to EC2 via AWS CodeDeploy.
+<a href="https://www.buymeacoffee.com/Dheeraj3" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="50">
+</a>
+
+## [Subscribe](https://www.youtube.com/@dheeraj-choudhary?sub_confirmation=1) to learn more About Artificial-Intellegence, Machine-Learning, Cloud & DevOps.
+
+<p align="center">
+<a href="https://www.linkedin.com/in/dheeraj-choudhary/" target="_blank">
+  <img height="100" alt="Dheeraj Choudhary | LinkedIN"  src="https://user-images.githubusercontent.com/60597290/152035581-a7c6c0c3-65c3-4160-89c0-e90ddc1e8d4e.png"/>
+</a> 
+
+<a href="https://www.youtube.com/@dheeraj-choudhary?sub_confirmation=1">
+    <img height="100" src="https://user-images.githubusercontent.com/60597290/152035929-b7f75d38-e1c2-4325-a97e-7b934b8534e2.png" />
+</a>    
+</p>
+
+</div>
 
 ---
 
@@ -214,4 +236,4 @@ http://<ElasticIP>:5000
 
 | Repo | Description |
 |------|-------------|
-| [`aws-cicd-qrcode-python-infra`](https://git-codecommit.<region>.amazonaws.com/v1/repos/aws-cicd-qrcode-python-infra) | CloudFormation stacks, infra pipeline, teardown script |
+| [`aws-cicd-qrcode-python-infra`](https://github.com/dheeraj3choudhary/aws-cicd-qrcode-python-infra) | CloudFormation stacks, infra pipeline, teardown script |
